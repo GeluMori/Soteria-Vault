@@ -1,0 +1,90 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: gold;
+    font-family: "Georgia", serif;
+}
+
+.nav{
+    max-width: 2000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.nav h1{
+    margin: center;
+    color: gold;
+}
+
+.logout-btn{
+    padding: 8px 16px;
+    background: #333;
+    color: gold;
+    border: 1px solid gold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.container{
+    width: 100%;
+    margin: 50px auto;
+}
+
+.password-table{
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+password-table th, 
+.password-table td{
+    border-bottom: 1px solid #333;
+    padding: 12px;
+    color: white;
+}
+
+.add-btn{
+    background: gold;
+    color: black;
+    padding : 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content{
+    background: #111;
+    border: 2px solid gold;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    color: white;
+}
+
+.output-box{
+    margin-top: 12px;
+    padding: 10px;
+    background: #222;
+    border: 1px solid gold;
+    border-radius: 5px;
+    word-break: break-all;
+}

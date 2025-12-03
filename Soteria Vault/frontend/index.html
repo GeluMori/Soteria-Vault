@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Password Manager</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class='container'>
+
+    <h1 class="title">Soteria Vault</h1>
+    <p class="subtitle">Your encrypted offline password manager</p>
+
+    <div class="card login-card">
+        <h2>Unlock Vault</h2>
+
+        <input type="password" id="masterPassword" placeholder="Enter Master Password">
+
+        <button onclick="unlockVault()" class="btn gold-btn">Unlock</button>
+
+        <p class="note">This device only uses AES-256 encryption.</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

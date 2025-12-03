@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Soteria Vault</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- (Optional) Lock/Dashboard wrappers in case you want to toggle later -->
+    <div id="vaultLock" style="display: none;"></div>
+
+    <div id="vaultDashboard">
+        <div class="nav">
+            <h1>Soteria Vault</h1>
+            <button id="logoutBtn" class="btn gold-btn">Logout</button>
+        </div>
+
+        <div class="container">
+            <h2>Your Passwords</h2>
+
+            <button class="btn gold-btn" id="addNewBtn">+ Add New</button>
+            <button id="openGeneratorBtn" class="btn gold-btn">Password Generator</button>
+
+            <!-- New password form -->
+            <div id="newPasswordForm" style="display: none; margin-top: 20px;">
+                <label>Service</label>
+                <input id="serviceInput" type="text" placeholder="Example: Gmail">
+
+                <label>Username / Email</label>
+                <input id="userInput" type="text" placeholder="email@example.com">
+
+                <label>Password</label>
+                <input id="passInput" type="text" placeholder="Password">
+
+                <br><br>
+                <button id="savePasswordBtn" class="btn gold-btn">Save</button>
+            </div>
+
+            <!-- Password table -->
+            <table id="password-table">
+                <thead>
+                    <tr>
+                        <th>Service</th>
+                        <th>Username</th>
+                        <th>Password</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="passwordTableBody">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Password Generator Modal -->
+    <div id="generatorModal" class="modal">
+        <div class="modal-content">
+            <h3>Password Generator</h3>
+            
+            <label>Password Length</label>
+            <input type="number" id="genLength" value="16" min="6" max="50">
+
+            <label><input type="checkbox" id="includeNumbers" checked> Include Numbers</label>
+            <label><input type="checkbox" id="includeSymbols" checked> Include Symbols</label>
+
+            <button id="generateBtn" class="btn gold-btn">Generate</button>
+
+            <div id="generatedOutput" class="output-box"></div>
+
+            <button id="copyGenBtn" class="btn gold-btn">Copy</button>
+            <button id="useGenBtn" class="btn gold-btn">Use Password</button>
+            <button id="closeGeneratorBtn" class="btn gold-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
